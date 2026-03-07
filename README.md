@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-🔭 I’m currently working as Associate Software  Developer at sumPRO <br>🌱 I’m currently learning & Building with Reactjs, DjangoREST<br>💬 Ask me about
+🔭 I’m currently working as Associate Software  Developer at sumPRO <br>🌱 learning & Building with Reactjs, DjangoREST
 
 
 ## 🌐 Socials:
