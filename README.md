@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-🔭 I’m currently working as Associate Software Developer at sumPRO <br>🌱 learning & Building with Reactjs, DjangoREST
+🔭 <br>🌱 learning & Building with Reactjs, DjangoREST
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/riturajpandey07/) 
